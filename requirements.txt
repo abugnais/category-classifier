@@ -1,4 +1,4 @@
-fastapi>=0.115
+fastapi>=0.168.4
 uvicorn[standard]>=0.30
 sentence-transformers>=3.0
 numpy>=1.26
